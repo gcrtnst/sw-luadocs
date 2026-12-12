@@ -124,13 +124,14 @@ object_id, is_success = server.spawnObject(transform_matrix, OBJECT_TYPE)
 	65 = binoculars,
 	66 = C4,
 	67 = grenade,
-	68 = vehicle_flare,
+	68 = vehicle_chaff,
 	69 = coal/resource,
 	70 = meteorite,
 	71 = glowstick,
 	72 = creature,
 	73 = drill_rod,
-	74 = fishing_lure,
+	74 = fishing_lure, (Not spawnable)
+	75 = fishing_hook (Not spawnable)
 
 ```
 

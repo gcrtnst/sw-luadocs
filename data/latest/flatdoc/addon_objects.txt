@@ -89,13 +89,14 @@ code
 .... 	65 = binoculars,
 .... 	66 = C4,
 .... 	67 = grenade,
-.... 	68 = vehicle_flare,
+.... 	68 = vehicle_chaff,
 .... 	69 = coal/resource,
 .... 	70 = meteorite,
 .... 	71 = glowstick,
 .... 	72 = creature,
 .... 	73 = drill_rod,
-.... 	74 = fishing_lure,
+.... 	74 = fishing_lure, (Not spawnable)
+.... 	75 = fishing_hook (Not spawnable)
 .... 
 body Spawn a world fire at the specified world position matrix. parent_vehicle_id should be 0 if the fire should not move relative to a vehicle. Fires will slowly grow until they reach 1 magnitude.
 code object_id, is_success = server.spawnFire(transform_matrix, fire_size, fire_magnitude, is_lit, is_explosive, parent_vehicle_id, explosion_magnitude)
